@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and the project follows Semantic Versioning.
 
+## [0.3.1]
+
+### Changed
+
+- Refreshed the dependency lockfile to the latest MSRV-compatible releases.
+
 ## [0.3.0]
 
 ### Changed
